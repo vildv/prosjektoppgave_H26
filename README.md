@@ -84,4 +84,4 @@ Nettets topologi og soneinndeling står i `modell/ptdf.jl`. Sone 1 er node 1–3
 
 ## Opphav
 
-Markedsmodellen (`7node.jl` og `ptdf.jl`) bygger på kode fra veileder Arild Helseth. Redispatch-modellen, funksjonene, case-filene og plottene er skrevet i dette prosjektet.
+Markedsmodellen (`7node.jl` og `ptdf.jl`) er kode fra veileder Arild Helseth. Redispatch-modellen, funksjonene, case-filene og plottene er skrevet i dette prosjektet.
