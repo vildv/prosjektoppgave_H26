@@ -1,6 +1,6 @@
 # Flaskehalskostnader i markedsklarering og spesialregulering
 
-Kode og resultater til prosjektoppgaven *Bottleneck Costs in Market Clearing and Redispatch – Comparing ATC and Flow-Based Market Coupling in a Seven-Node System* (Vilde Vikane, NTNU, desember 2026). Veileder: Arild Helseth. Medveiledere: Matthias Hofmann og Eirik Haugen (Statnett).
+Kode og resultater til prosjektoppgaven *Congestion Costs in Market Clearing and Operation – Comparing ATC and Flow-Based Market Coupling in a Seven-Node System* (Vilde Vikane, NTNU, desember 2026). Veileder: Arild Helseth. Medveiledere: Matthias Hofmann og Eirik Haugen (Statnett).
 
 Modellen er et stilisert 7-nodesystem med tre soner. Markedet klareres først med nodeprising (NOD), ATC eller flytbasert markedskobling (FB). Deretter løser en redispatch-modell (spesialregulering) eventuelle overlaster i det fysiske nettet. Markedskostnad, reguleringskostnad og totalkostnad sammenlignes for de tre metodene.
 
